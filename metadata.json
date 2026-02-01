@@ -1,0 +1,7 @@
+{
+  "name": "Academic Forum",
+  "description": "A feature-rich study forum and Q&A platform with gamification, subject-based filtering, and AI-powered study assistance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
